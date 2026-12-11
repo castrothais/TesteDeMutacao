@@ -1,0 +1,25 @@
+{
+  "name": "mutineercalculadora",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "jest",
+    "mutineer": "mutineer run",
+    "mutineer:init": "mutineer init"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/core": "^8.1.3",
+    "@babel/preset-env": "^8.0.7",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@mutineerjs/mutineer": "^0.12.6"
+  }
+}
